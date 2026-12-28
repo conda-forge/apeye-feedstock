@@ -1,18 +1,18 @@
 {% set name = "apeye" %}
-{% set version = "1.4.1" %}
+{% set version = "1.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/apeye-{{ version }}.tar.gz
-  sha256: 14ea542fad689e3bfdbda2189a354a4908e90aee4bf84c15ab75d68453d76a36
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/apeye-{{ version }}.tar.gz
+  sha256: 4b7ea441327ef908e1cd52ac36dcef68929cf719530f8be47add35fcefad5d36
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
